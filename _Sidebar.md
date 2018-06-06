@@ -20,6 +20,7 @@
 * [Displays](https://github.com/toolbuddy/papoGen.css/wiki/Displays)
     * [Alert]()
     * [Card]()
+    * [Comment]()
     * [Form]()
     * [Items]()
     * [Statistics]()
@@ -37,3 +38,4 @@
     * [Tabs]()
     * [Timeline]()
     * [Tooltip]()
+* Feedback (Update soon.)
