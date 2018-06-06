@@ -19,6 +19,7 @@
 * A standard divider, as default
 * **Example**
     ```html
+    <div class="divider"></div>
     ```
 
 ### 1.2 Horizontal
