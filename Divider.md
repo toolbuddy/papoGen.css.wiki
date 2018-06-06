@@ -1,16 +1,16 @@
 > * A divider is used to partition content into groups.
 > * **Prefix:** `divider`
 
-| Attributes (Default*) | Description |
+| Attributes (Default*) | Name | Description |
 |---|---|
-| Divider* | A standard divider, as default |
-| Horizontal | A divider divides content horizontal |
-| Vertical | A divider divides content vertically |
-| Cleared | Clear the contents above the divider |
-| Compact | A compact divider without any space above or below it |
-| Hidden | A hidden divider divides content without a dividing line |
-| Inverted | A divider with colors inverted |
-| Section | A divider divides sections of content with more margins |
+| Divider* | `divider` | A standard divider, as default |
+| Horizontal | `divider-horizontal` | A divider divides content horizontal |
+| Vertical | `divider-vertical` | A divider divides content vertically |
+| Cleared | `divider-cleared` | Clear the contents above the divider |
+| Compact | `divider-compact` | A compact divider without any space above or below it |
+| Hidden | `divider-hidden` | A hidden divider divides content without a dividing line |
+| Inverted | `divider-inverted` | A divider with colors inverted |
+| Section | `divider-section` | A divider divides sections of content with more margins |
 
 ## 1. Types
 
@@ -27,6 +27,7 @@
 * A divider divides content horizontal
 * **Example**
     ```html
+    <div class="divider-"></div>
     ```
 
 ### 1.3 Vertical
