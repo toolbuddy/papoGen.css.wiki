@@ -23,7 +23,7 @@
     * [Comment]()
     * [Form]()
     * [Items]()
-    * [Statistics]()
+    * [Statistic]()
     * [Table]()
 * [Modules](https://github.com/toolbuddy/papoGen.css/wiki/Modules)
     * [Accordion]()
