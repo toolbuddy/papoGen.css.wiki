@@ -2,7 +2,7 @@
 > * **Prefix:** `divider`
 
 | Attributes (Default*) | Name | Description |
-|---|---|
+|---|---|---|
 | Divider* | `divider` | A standard divider, as default |
 | Horizontal | `divider-horizontal` | A divider divides content horizontal |
 | Vertical | `divider-vertical` | A divider divides content vertically |
