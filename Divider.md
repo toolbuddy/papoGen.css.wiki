@@ -3,7 +3,7 @@
 
 | Attributes | Description |
 |---|---|
-|
+| | |
 
 ## 1. Types
 
