@@ -1,5 +1,5 @@
-> A divider is used to partition content into groups.
-> **Prefix:** `divider`
+> * A divider is used to partition content into groups.
+> * **Prefix:** `divider`
 
 | Attributes | Description |
 |---|---|
