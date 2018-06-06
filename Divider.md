@@ -1,4 +1,9 @@
 > A divider is used to partition content into groups.
+> **Prefix:** `divider`
+
+| Attributes | Description |
+|---|---|
+|
 
 ## 1. Types
 
@@ -26,7 +31,7 @@
 ---
 ## 2. Variations
 
-### 2.1 Inverted
+### 2.1 Clearing
 
 * 
 * **Example**
@@ -47,17 +52,16 @@
     ```html
     ```
 
-### 2.4 Section
+### 2.4 Inverted
 
 * 
 * **Example**
     ```html
     ```
 
-### 2.5 Clearing
+### 2.5 Section
 
 * 
 * **Example**
     ```html
     ```
-
