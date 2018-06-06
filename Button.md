@@ -2,57 +2,157 @@
 
 ## 1. Types
 
-### 1.1 - Default
+### 1.1 Default
 
 * Default Button
 * Primary Button
 * Secondary Button
 
-### 1.2 - Basic
+### 1.2 Basic
+
+* 
+* **Example**
+    ```html
+    ```
 
 ### 1.3 Inverted
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 1.4 Icon
+
+* 
+* **Example**
+    ```html
+    ```
 
 ### 1.5 Label
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 1.6 Labeled Icon
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 1.7 Animated
+
+* 
+* **Example**
+    ```html
+    ```
 
 ---
 ## 2. Groups
 
 ### 2.1 Buttons
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 2.2 Icon Buttons
+
+* 
+* **Example**
+    ```html
+    ```
 
 ---
 ## 3. States
 
 ### 3.1 Active
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 3.2 Disabled
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 3.3 Loading
+
+* 
+* **Example**
+    ```html
+    ```
 
 ---
 ## 4. Variations
 
 ### 4.1 Colored
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 4.2 Size
+
+* 
+* **Example**
+    ```html
+    ```
 
 ### 4.3 Toggle
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 4.4 Positive
+
+* 
+* **Example**
+    ```html
+    ```
 
 ### 4.5 Negative
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 4.6 Fluid
+
+* 
+* **Example**
+    ```html
+    ```
 
 ### 4.7 Circular
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 4.8 Horizontal Attached
 
+* 
+* **Example**
+    ```html
+    ```
+
 ### 4.9 Vertical Attached
+
+* 
+* **Example**
+    ```html
+    ```
