@@ -1,9 +1,16 @@
 > * A divider is used to partition content into groups.
 > * **Prefix:** `divider`
 
-| Attributes (Default*) | Name | Description |
+* Default
+
+| Default | Name | Description |
 |---|---|---|
 | Divider* | `divider` | A standard divider, as default |
+
+* Attributes
+
+| Attributes | Name | Description |
+|---|---|---|
 | Horizontal | `divider-horizontal` | A divider divides content horizontal |
 | Vertical | `divider-vertical` | A divider divides content vertically |
 | Cleared | `divider-cleared` | Clear the contents above the divider |
