@@ -4,7 +4,7 @@
 
 ### 1.1 Default
 
-* **Definition:** 
+* **Definition:** A standard divider, as default.
 * **Example**
     ```html
     ```
