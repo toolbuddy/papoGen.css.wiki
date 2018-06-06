@@ -25,4 +25,8 @@ This repository is going to implement *papoGen.css* for *papoGen* owned CSS UI t
 ---
 ## Authors
 
-* [Yung-Sheng Lu](https://github.com/yungshenglu)
+* [David Lu](https://github.com/yungshenglu)
+* [lavamore]()
+* []()
+* []()
+* []()
