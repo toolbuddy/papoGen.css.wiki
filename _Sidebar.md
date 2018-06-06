@@ -2,6 +2,7 @@
 * [Introduction](https://github.com/toolbuddy/papoGen.css/wiki/Introduction)
 * [Usage](https://github.com/toolbuddy/papoGen.css/wiki/Usage)
 * [Global](https://github.com/toolbuddy/papoGen.css/wiki/Global)
+    * [Global](https://github.com/toolbuddy/papoGen.css/wiki/Global)
 * [Component](https://github.com/toolbuddy/papoGen.css/wiki/Component)
 * [Collection](https://github.com/toolbuddy/papoGen.css/wiki/Collection)
 * [View](https://github.com/toolbuddy/papoGen.css/wiki/View)
