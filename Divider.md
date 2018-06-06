@@ -1,4 +1,4 @@
-> A button is going to trigger an action.
+> A divider is used to partition content into groups.
 
 ## 1. Types
 
@@ -19,20 +19,13 @@ Clearing *
 ---
 ## 2. Variations
 
-### 4.1 Colored
+### 2.1 Inverted
 
-### 4.2 Size
+### 2.2 Fitted
 
-### 4.3 Toggle
+### 2.3 Hidden
 
-### 4.4 Positive
+### 2.4 Section
 
-### 4.5 Negative
+### 2.5 Clearing
 
-### 4.6 Fluid
-
-### 4.7 Circular
-
-### 4.8 Horizontal Attached
-
-### 4.9 Vertically Attached
