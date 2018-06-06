@@ -55,4 +55,4 @@
 
 ### 4.8 Horizontal Attached
 
-### 4.9 Vertically Attached
+### 4.9 Vertical Attached
