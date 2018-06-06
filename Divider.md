@@ -4,28 +4,60 @@
 
 ### 1.1 Default
 
+* **Definition:** 
+* **Example**
+    ```html
+    ```
+
 ### 1.2 Horizontal
+
+* **Definition:** 
+* **Example**
+    ```html
+    ```
 
 ### 1.3 Vertical
 
-
-Variations
-Inverted：反色分隔線，定義以黑色為底色的分隔線。
-Fitted：緊貼分隔線，分隔線與上下元件間沒有間距。
-Hidden：隱藏分隔線。
-Section *：段落分隔線，專為文章段落切段。
-Clearing *
+* **Definition:**
+* **Example**
+    ```html
+    ```
 
 ---
 ## 2. Variations
 
 ### 2.1 Inverted
 
+* **Definition:** 
+* **Example**
+    ```html
+    ```
+
 ### 2.2 Fitted
+
+* **Definition:** 
+* **Example**
+    ```html
+    ```
 
 ### 2.3 Hidden
 
+* **Definition:** 
+* **Example**
+    ```html
+    ```
+
 ### 2.4 Section
 
+* **Definition:** 
+* **Example**
+    ```html
+    ```
+
 ### 2.5 Clearing
+
+* **Definition:** 
+* **Example**
+    ```html
+    ```
 
