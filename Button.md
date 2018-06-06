@@ -2,13 +2,13 @@
 
 ## 1. Types
 
-### 1.1 Default
+### 1.1 - Default
 
 * Default Button
 * Primary Button
 * Secondary Button
 
-### 1.2 Basic
+### 1.2 - Basic
 
 ### 1.3 Inverted
 
