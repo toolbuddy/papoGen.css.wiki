@@ -35,7 +35,7 @@
 * A divider divides content horizontal
 * **Example**
     ```html
-    <div class="divider-horizontal"></div>
+    <div class="divider divider-horizontal"></div>
     ```
 
 ### 1.3 Vertical
@@ -43,7 +43,7 @@
 * A divider divides content vertical
 * **Example**
     ```html
-    <div class="divider-vertcal"></div>
+    <div class="divider divider-vertcal"></div>
     ```
 
 ---
@@ -54,7 +54,7 @@
 * Clear the contents above the divider
 * **Example**
     ```html
-    <div class="divider-cleared"></div>
+    <div class="divider divider-cleared"></div>
     ```
 
 ### 2.2 Compact
@@ -62,7 +62,7 @@
 * A compact divider without any space above or below it
 * **Example**
     ```html
-    <div class="divider-compact"></div>
+    <div class="divider divider-compact"></div>
     ```
 
 ### 2.3 Hidden
@@ -70,7 +70,7 @@
 * A hidden divider divides content without a dividing line
 * **Example**
     ```html
-    <div class="divider-hidden"></div>
+    <div class="divider divider-hidden"></div>
     ```
 
 ### 2.4 Inverted
@@ -78,7 +78,7 @@
 * A divider with colors inverted
 * **Example**
     ```html
-    <div class="divider-inverted"></div>
+    <div class="divider divider-inverted"></div>
     ```
 
 ### 2.5 Section
@@ -86,5 +86,5 @@
 * A divider divides sections of content with more margins
 * **Example**
     ```html
-    <div class="divider-section"></div>
+    <div class="divider divider-section"></div>
     ```
