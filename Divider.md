@@ -11,8 +11,8 @@
 
     | Attributes | Name | Description |
     |---|---|---|
-    | Horizontal | `divider-horizontal` | A divider divides content horizontal |
-    | Vertical | `divider-vertical` | A divider divides content vertical |
+    | Horizontal | `divider-h` | A divider divides content horizontal |
+    | Vertical | `divider-v` | A divider divides content vertical |
     | Cleared | `divider-cleared` | Clear the contents above the divider |
     | Compact | `divider-compact` | A compact divider without any space above or below it |
     | Hidden | `divider-hidden` | A hidden divider divides content without a dividing line |
