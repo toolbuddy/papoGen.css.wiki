@@ -43,7 +43,7 @@
 * A divider divides content vertical
 * **Example**
     ```html
-    <div class="divider divider-vertcal"></div>
+    <div class="divider divider-vertical"></div>
     ```
 
 ---
