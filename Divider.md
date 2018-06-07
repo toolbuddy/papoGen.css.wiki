@@ -35,7 +35,7 @@
 * A divider divides content horizontal
 * **Example**
     ```html
-    <div class="divider divider-horizontal"></div>
+    <div class="divider divider-h"></div>
     ```
 
 ### 1.3 Vertical
@@ -43,7 +43,7 @@
 * A divider divides content vertical
 * **Example**
     ```html
-    <div class="divider divider-vertical"></div>
+    <div class="divider divider-v"></div>
     ```
 
 ---
