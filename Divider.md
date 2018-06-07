@@ -5,19 +5,19 @@
 
     | Default | Name | Description |
     |---|---|---|
-    | Divider* | `divider` | A standard divider, as default |
+    | Divider | `divider` | A standard divider, as default |
 
 * Attributes
 
-| Attributes | Name | Description |
-|---|---|---|
-| Horizontal | `divider-horizontal` | A divider divides content horizontal |
-| Vertical | `divider-vertical` | A divider divides content vertically |
-| Cleared | `divider-cleared` | Clear the contents above the divider |
-| Compact | `divider-compact` | A compact divider without any space above or below it |
-| Hidden | `divider-hidden` | A hidden divider divides content without a dividing line |
-| Inverted | `divider-inverted` | A divider with colors inverted |
-| Section | `divider-section` | A divider divides sections of content with more margins |
+    | Attributes | Name | Description |
+    |---|---|---|
+    | Horizontal | `divider-horizontal` | A divider divides content horizontal |
+    | Vertical | `divider-vertical` | A divider divides content vertically |
+    | Cleared | `divider-cleared` | Clear the contents above the divider |
+    | Compact | `divider-compact` | A compact divider without any space above or below it |
+    | Hidden | `divider-hidden` | A hidden divider divides content without a dividing line |
+    | Inverted | `divider-inverted` | A divider with colors inverted |
+    | Section | `divider-section` | A divider divides sections of content with more margins |
 
 ## 1. Types
 
