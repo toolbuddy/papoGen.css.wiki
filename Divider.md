@@ -19,6 +19,7 @@
     | Inverted | `divider-inverted` | A divider with colors inverted |
     | Section | `divider-section` | A divider divides sections of content with more margins |
 
+---
 ## 1. Types
 
 ### 1.1 Default
