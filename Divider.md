@@ -3,9 +3,9 @@
 
 * Default
 
-| Default | Name | Description |
-|---|---|---|
-| Divider* | `divider` | A standard divider, as default |
+    | Default | Name | Description |
+    |---|---|---|
+    | Divider* | `divider` | A standard divider, as default |
 
 * Attributes
 
