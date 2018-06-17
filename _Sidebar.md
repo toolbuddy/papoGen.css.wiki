@@ -7,7 +7,7 @@
 * [Layouts]()
     * [Container](https://github.com/toolbuddy/papoGen.css/wiki/Container)
     * [Grid](https://github.com/toolbuddy/papoGen.css/wiki/Grid)
-* [Components](https://github.com/toolbuddy/papoGen.css/wiki/Components)
+* [Elements](https://github.com/toolbuddy/papoGen.css/wiki/Elements)
     * [Button](https://github.com/toolbuddy/papoGen.css/wiki/Button)
     * [Divider](https://github.com/toolbuddy/papoGen.css/wiki/Divider)
     * [Header](https://github.com/toolbuddy/papoGen.css/wiki/Header)
