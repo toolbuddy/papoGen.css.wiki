@@ -1,4 +1,4 @@
-An accordion is used to layout and align the content.
+An *accordion* is used to allows users to toggle the display of sections of content
 
 * **Prefix:** `accordion`
 * **Default**
