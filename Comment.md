@@ -1,4 +1,4 @@
-A *comment* is used to note some information that explains in detail
+A *comment* is used to display user's feedback
 
 * **Prefix:** `comment`
 * **Default**
