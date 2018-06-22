@@ -4,10 +4,10 @@
 * [Global](https://github.com/toolbuddy/papoGen.css/wiki/Global)
     * [Reset]()
     * [Variables](https://github.com/toolbuddy/papoGen.css/wiki/Variables)
-* [Layouts]()
+* Layouts
     * [Container](https://github.com/toolbuddy/papoGen.css/wiki/Container)
     * [Grid](https://github.com/toolbuddy/papoGen.css/wiki/Grid)
-* [Elements](https://github.com/toolbuddy/papoGen.css/wiki/Elements)
+* Elements
     * [Button](https://github.com/toolbuddy/papoGen.css/wiki/Button)
     * [Divider](https://github.com/toolbuddy/papoGen.css/wiki/Divider)
     * [Header](https://github.com/toolbuddy/papoGen.css/wiki/Header)
@@ -18,7 +18,7 @@
     * [List](https://github.com/toolbuddy/papoGen.css/wiki/List)
     * [Section](https://github.com/toolbuddy/papoGen.css/wiki/Section)
     * [Steps](https://github.com/toolbuddy/papoGen.css/wiki/Steps)
-* [Displays](https://github.com/toolbuddy/papoGen.css/wiki/Displays)
+* Displays
     * [Alert](https://github.com/toolbuddy/papoGen.css/wiki/Alert)
     * [Card](https://github.com/toolbuddy/papoGen.css/wiki/Card)
     * [Comment](https://github.com/toolbuddy/papoGen.css/wiki/Comment)
@@ -26,7 +26,7 @@
     * [Items](https://github.com/toolbuddy/papoGen.css/wiki/Items)
     * [Statistic](https://github.com/toolbuddy/papoGen.css/wiki/Statistic)
     * [Table](https://github.com/toolbuddy/papoGen.css/wiki/Table)
-* [Modules](https://github.com/toolbuddy/papoGen.css/wiki/Modules)
+* Modules
     * [Accordion](https://github.com/toolbuddy/papoGen.css/wiki/Accordion)
     * [Breadcrumb](https://github.com/toolbuddy/papoGen.css/wiki/Breadcrumb)
     * [Carousel](https://github.com/toolbuddy/papoGen.css/wiki/Carousel)
