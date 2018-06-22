@@ -1,4 +1,4 @@
-A grid is used to layout and align the content.
+A *grid* is used to layout and align the content.
 
 * **Prefix:** `grid`
 * **Default**
