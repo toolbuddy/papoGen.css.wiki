@@ -1,4 +1,4 @@
-A checkbox is used to layout and align the content.
+A *checkbox* is used to check a value from a set of options
 
 * **Prefix:** `checkbox`
 * **Default**
