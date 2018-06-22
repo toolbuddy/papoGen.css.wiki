@@ -1,4 +1,4 @@
-A *menu* is used to layout and align the content.
+A *menu* is used to present grouped navigation
 
 * **Prefix:** `menu`
 * **Default**
