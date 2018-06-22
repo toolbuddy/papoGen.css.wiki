@@ -1,7 +1,7 @@
 * [Getting Started](https://github.com/toolbuddy/papoGen.css/wiki)
 * [Introduction](https://github.com/toolbuddy/papoGen.css/wiki/Introduction)
 * [Usage](https://github.com/toolbuddy/papoGen.css/wiki/Usage)
-* [Global](https://github.com/toolbuddy/papoGen.css/wiki/Global)
+* Global
     * [Reset]()
     * [Variables](https://github.com/toolbuddy/papoGen.css/wiki/Variables)
 * Layouts
