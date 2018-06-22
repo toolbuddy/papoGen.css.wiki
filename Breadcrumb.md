@@ -1,4 +1,4 @@
-A breadcrumb is used to layout and align the content.
+A *breadcrumb* is used to represent the hierarchy between content
 
 * **Prefix:** `breadcrumb`
 * **Default**
