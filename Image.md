@@ -1,4 +1,4 @@
-An image is used to layout and align the content.
+An *image* is used to present a graphic representation of something
 
 * **Prefix:** `img`
 * **Default**
