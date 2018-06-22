@@ -1,5 +1,18 @@
-> A button is going to trigger an action.
+A button is going to trigger an action.
 
+* **Prefix:** `btn`
+* **Default**
+
+    | Default | Name | Description |
+    |---|---|---|
+    | Button | `btn` | A standard button, as default |
+
+* **Attributes**
+
+    | Attributes | Name | Description |
+    |---|---|---|
+
+---
 ## 1. Types
 
 ### 1.1 Default
