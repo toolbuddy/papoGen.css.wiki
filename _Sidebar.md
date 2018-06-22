@@ -37,7 +37,7 @@
     * [Modal](https://github.com/toolbuddy/papoGen.css/wiki/Modal)
     * [Progress](https://github.com/toolbuddy/papoGen.css/wiki/Progress)
     * [Rating](https://github.com/toolbuddy/papoGen.css/wiki/Rating)
-    * [Tabs](https://github.com/toolbuddy/papoGen.css/wiki/Tabs)
+    * [Tab](https://github.com/toolbuddy/papoGen.css/wiki/Tab)
     * [Timeline](https://github.com/toolbuddy/papoGen.css/wiki/Timeline)
     * [Tooltip](https://github.com/toolbuddy/papoGen.css/wiki/Tooltips)
 * Feedback (Update soon.)
