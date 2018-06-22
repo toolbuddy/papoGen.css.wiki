@@ -1,4 +1,4 @@
-A *tab* is used to layout and align the content.
+A *tab* is used to hide the section of content activated by a menu
 
 * **Prefix:** `tab`
 * **Default**
