@@ -1,4 +1,4 @@
-An item is used to layout and align the content.
+An *item* is used to display large collections of content
 
 * **Prefix:** `item`
 * **Default**
