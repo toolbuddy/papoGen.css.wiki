@@ -3,17 +3,16 @@ Variables is a set of global constraints that define the basic parameters of all
 ---
 ## 1. Content
 
-### 1.1 Headers
+### 1.1 Text Size
 
-* Define the size of headers for standard using
-* **Example**
-    ```html
-    <h1>First Header</h1>
-    <h2>Second Header</h2>
-    <h3>Third Header</h3>
-    <h4>Fourth Header</h4>
-    <h5>Fifth Header</h5>
-    ```
+* Define the size of header and normal text for standard using
+
+    | Content | Size | Content | Size |
+    |---|---|---|---|
+    | `<h1></h1>` | `2.5rem` | `<h5></h5>` | `1.25rem` |
+    | `<h2></h2>` | `2rem` | `<h6></h6>` | `1rem` |
+    | `<h3></h3>` | `1.75rem` | `<p></p>` | `1rem` |
+    | `<h4></h4>` | `1.5rem` | | |
 
 ### 1.2 Fonts
 
