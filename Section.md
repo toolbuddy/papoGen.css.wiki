@@ -5,7 +5,7 @@ A section is used to layout and align the content.
 
     | Default | Name | Description |
     |---|---|---|
-    | Section | `section` | A standard grid, as default |
+    | Section | `section` | A standard section, as default |
 
 * **Attributes**
 
