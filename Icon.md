@@ -1,4 +1,4 @@
-An icon is used to layout and align the content.
+An *icon* is used to represent a simple meaning of something else
 
 * **Prefix:** `icon`
 * **Default**
