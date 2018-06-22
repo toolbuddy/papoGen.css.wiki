@@ -1,0 +1,1 @@
+A grid is used to harmonize negative space in a layout.
