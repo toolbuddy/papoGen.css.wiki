@@ -1,4 +1,4 @@
-A card is used to layout and align the content.
+A *card* is used to display content in a manner similar to a card's format
 
 * **Prefix:** `card`
 * **Default**
