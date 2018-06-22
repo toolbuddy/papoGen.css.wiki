@@ -24,7 +24,7 @@
     * [Card](https://github.com/toolbuddy/papoGen.css/wiki/Card)
     * [Comment](https://github.com/toolbuddy/papoGen.css/wiki/Comment)
     * [Form](https://github.com/toolbuddy/papoGen.css/wiki/Form)
-    * [Items](https://github.com/toolbuddy/papoGen.css/wiki/Items)
+    * [Item](https://github.com/toolbuddy/papoGen.css/wiki/Item)
     * [Statistic](https://github.com/toolbuddy/papoGen.css/wiki/Statistic)
     * [Table](https://github.com/toolbuddy/papoGen.css/wiki/Table)
 * Modules
