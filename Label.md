@@ -1,4 +1,4 @@
-A label is used to layout and align the content.
+A *label* is used to represent the category of content
 
 * **Prefix:** `label`
 * **Default**
