@@ -1,5 +1,6 @@
 * [Getting Started](https://github.com/toolbuddy/papoGen.css/wiki)
-* [Introduction](https://github.com/toolbuddy/papoGen.css/wiki/Introduction)
+* Introduction
+    * [Terminology](https://github.com/toolbuddy/papoGen.css/wiki/Terminology)
 * [Usage](https://github.com/toolbuddy/papoGen.css/wiki/Usage)
 * Global
     * [Reset]()
