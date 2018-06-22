@@ -1,4 +1,4 @@
-A list is used to layout and align the content.
+A *list* is used to list related content
 
 * **Prefix:** `list`
 * **Default**
