@@ -1,4 +1,4 @@
-A *timeline* is used to layout and align the content.
+A *timeline* is used to display a set of events on a timeline in vertical
 
 * **Prefix:** `timeline`
 * **Default**
