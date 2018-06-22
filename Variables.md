@@ -5,7 +5,7 @@ Variables is a set of global constraints that define the basic parameters of all
 
 ### 1.1 Text Size
 
-* Define the size of header and normal text for standard using
+* Define the size of the header and normal text for standard using
 
     | Content | Size | Content | Size |
     |---|---|---|---|
@@ -24,7 +24,11 @@ Variables is a set of global constraints that define the basic parameters of all
     * Medium: `500`
     * Bold: `700`
 
-Quicksand:300,400,500,700&amp;subset=latin-ext
+### 1.3 Icons
+
+* For more detail on icons, you can refer our [documents - icon](https://github.com/toolbuddy/papoGen.css/wiki/Icon)
+    > *papoGen.css* includes a complete port of [Font Awesome 5.0.8](https://fontawesome.com) designed the [FontAwesome](https://twitter.com/fontawesome) team for its standard icon set.
+
 ---
 ## 2. Variables
 
