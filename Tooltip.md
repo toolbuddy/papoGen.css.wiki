@@ -1,4 +1,4 @@
-A *tooltip* is used to layout and align the content.
+A *tooltip* is used to show some tips on top of a component
 
 * **Prefix:** `tooltip`
 * **Default**
