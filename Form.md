@@ -1,4 +1,4 @@
-A form is used to layout and align the content.
+A *form* is used to display a group of input fields in a structured way
 
 * **Prefix:** `form`
 * **Default**
