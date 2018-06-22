@@ -1,4 +1,4 @@
-A *step* shows the status of an activity in a series process
+A *step* is used to present the status of an activity in a series process
 
 * **Prefix:** `step`
 * **Default**
