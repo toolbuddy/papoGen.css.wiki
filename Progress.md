@@ -1,4 +1,4 @@
-A *progress* is used to layout and align the content.
+A *progress* is used to present the progression of a task
 
 * **Prefix:** `progress`
 * **Default**
