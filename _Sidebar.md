@@ -3,7 +3,7 @@
 * [Usage](https://github.com/toolbuddy/papoGen.css/wiki/Usage)
 * [Global](https://github.com/toolbuddy/papoGen.css/wiki/Global)
     * [Reset]()
-    * [Sites]()
+    * [Variables](https://github.com/toolbuddy/papoGen.css/wiki/Variables)
 * [Layouts]()
     * [Container](https://github.com/toolbuddy/papoGen.css/wiki/Container)
     * [Grid](https://github.com/toolbuddy/papoGen.css/wiki/Grid)
