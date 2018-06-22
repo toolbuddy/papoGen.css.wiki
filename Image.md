@@ -5,7 +5,7 @@ An image is used to layout and align the content.
 
     | Default | Name | Description |
     |---|---|---|
-    | Image | `img` | A standard img, as default |
+    | Image | `img` | A standard image, as default |
 
 * **Attributes**
 
