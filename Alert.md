@@ -1,4 +1,4 @@
-An alert is used to layout and align the content.
+An *alert* is used to note some information that explains in detail
 
 * **Prefix:** `alert`
 * **Default**
