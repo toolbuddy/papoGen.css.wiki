@@ -1,4 +1,4 @@
-A header is used to layout and align the content.
+A *header* is used to layout and align the content.
 
 * **Prefix:** `hdr`
 * **Default**
