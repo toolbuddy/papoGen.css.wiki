@@ -1,4 +1,4 @@
-A carousel is used to layout and align the content.
+A *carousel* is used to display content in slides mode scales with its container.
 
 * **Prefix:** `carousel`
 * **Default**
