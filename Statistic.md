@@ -1,4 +1,4 @@
-A statistic is used to layout and align the content.
+A *statistic* is used to display the current value of an attribute for emphasizing
 
 * **Prefix:** `statistic`
 * **Default**
