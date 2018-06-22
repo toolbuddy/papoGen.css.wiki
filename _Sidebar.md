@@ -39,5 +39,5 @@
     * [Rating](https://github.com/toolbuddy/papoGen.css/wiki/Rating)
     * [Tab](https://github.com/toolbuddy/papoGen.css/wiki/Tab)
     * [Timeline](https://github.com/toolbuddy/papoGen.css/wiki/Timeline)
-    * [Tooltip](https://github.com/toolbuddy/papoGen.css/wiki/Tooltips)
+    * [Tooltip](https://github.com/toolbuddy/papoGen.css/wiki/Tooltip)
 * Feedback (Update soon.)
