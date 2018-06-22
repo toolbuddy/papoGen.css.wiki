@@ -1,9 +1,37 @@
 Variables is a set of global constraints that define the basic parameters of all our UI elements.
 
 ---
-## Colors
+## 1. Content
 
-* Define the basic using colors
+### 1.1 Headers
+
+* Define the size of headers for standard using
+* **Example**
+    ```html
+    <h1>First Header</h1>
+    <h2>Second Header</h2>
+    <h3>Third Header</h3>
+    <h4>Fourth Header</h4>
+    <h5>Fifth Header</h5>
+    ```
+
+### 1.2 Fonts
+
+* Font: [Quicksand on Google Fonts](https://fonts.google.com/specimen/Quicksand)
+    > For your own customized font, you can override by yourself
+* Supports
+    * Light: `300`
+    * Regular: `400`
+    * Medium: `500`
+    * Bold: `700`
+
+Quicksand:300,400,500,700&amp;subset=latin-ext
+---
+## 2. Variables
+
+### 2.1 Standard Colors
+
+* Define the standard using colors
 
     | Variable | Hex values | Variable | Hex values |
     |---|---|---|---|
@@ -14,6 +42,8 @@ Variables is a set of global constraints that define the basic parameters of all
     * The color `secondary` is same as the color `black` we defined
     * The color `link` is same as the color `navy` we defined
     * The color `link-hover` is same as the color `inv-navy` we defined
+
+### 2.2 Colors
 
 * Define a set of hex values for common named colors
 
@@ -26,4 +56,3 @@ Variables is a set of global constraints that define the basic parameters of all
     | `teal` | #0FB9B1 | `inv_teal` | #2BCBBA | `black` | #1B1C1D | `inv-black` | #545454 |
     | `blue` | #2D98DA | `inv-blue` | #45AAF2 | `white` | #FFFFFF | | |
     | `navy` | #3867D6 | `inv-navy` | #4B7BEC | | | | |
-
