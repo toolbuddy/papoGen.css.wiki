@@ -1,4 +1,4 @@
-A section is used to layout and align the content.
+A *section* is used to create a segment for related content
 
 * **Prefix:** `section`
 * **Default**
