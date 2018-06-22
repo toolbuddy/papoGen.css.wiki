@@ -1,4 +1,4 @@
-A *rating* is used to layout and align the content.
+A *rating* is used to indicate the interest in content
 
 * **Prefix:** `rating`
 * **Default**
