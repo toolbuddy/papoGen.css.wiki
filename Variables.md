@@ -1,4 +1,4 @@
-Variables is a set of global constraints that define the basic parameters of all our UI elements.
+*Variables* is a set of global constraints that define the basic parameters of all our UI elements.
 
 ---
 ## 1. Content
