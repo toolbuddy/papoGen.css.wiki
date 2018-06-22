@@ -1,4 +1,4 @@
-A *header* is used to layout and align the content.
+A *header* is used to presents a short summary of following content
 
 * **Prefix:** `hdr`
 * **Default**
