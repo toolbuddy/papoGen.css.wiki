@@ -1,4 +1,4 @@
-A table is used to layout and align the content.
+A *table* is used to display a collection of data grouped into rows
 
 * **Prefix:** `table`
 * **Default**
