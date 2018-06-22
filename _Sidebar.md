@@ -2,7 +2,7 @@
 * Introduction
     * [Terminology](https://github.com/toolbuddy/papoGen.css/wiki/Terminology)
 * [Usage](https://github.com/toolbuddy/papoGen.css/wiki/Usage)
-* Global
+* Globals
     * [Reset]()
     * [Variables](https://github.com/toolbuddy/papoGen.css/wiki/Variables)
 * Layouts
