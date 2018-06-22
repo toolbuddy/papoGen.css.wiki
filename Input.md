@@ -1,4 +1,4 @@
-A input is used to layout and align the content.
+An *input* is used to obtain a response from a user
 
 * **Prefix:** `input`
 * **Default**
