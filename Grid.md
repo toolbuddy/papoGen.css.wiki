@@ -1,6 +1,6 @@
-> * A grid is used to layout and align the content.
-> * **Prefix:** `grid`
+A grid is used to layout and align the content.
 
+* **Prefix:** `grid`
 * **Default**
 
     | Default | Name | Description |
