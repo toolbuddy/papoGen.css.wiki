@@ -1,4 +1,4 @@
-A comment is used to layout and align the content.
+A *comment* is used to note some information that explains in detail
 
 * **Prefix:** `comment`
 * **Default**
