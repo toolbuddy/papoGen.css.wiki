@@ -1,4 +1,4 @@
-A divider is used to partition content into groups.
+A *divider* is used to partition content into groups.
 
 * **Prefix:** `divider`
 * **Default**
