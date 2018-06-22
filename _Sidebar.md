@@ -18,7 +18,7 @@
     * [Label](https://github.com/toolbuddy/papoGen.css/wiki/Label)
     * [List](https://github.com/toolbuddy/papoGen.css/wiki/List)
     * [Section](https://github.com/toolbuddy/papoGen.css/wiki/Section)
-    * [Steps](https://github.com/toolbuddy/papoGen.css/wiki/Steps)
+    * [Step](https://github.com/toolbuddy/papoGen.css/wiki/Step)
 * Displays
     * [Alert](https://github.com/toolbuddy/papoGen.css/wiki/Alert)
     * [Card](https://github.com/toolbuddy/papoGen.css/wiki/Card)
