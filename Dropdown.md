@@ -1,4 +1,4 @@
-A *dropdown* is used to layout and align the content.
+A *dropdown* is used to select a value from a series of options
 
 * **Prefix:** `dropdown`
 * **Default**
