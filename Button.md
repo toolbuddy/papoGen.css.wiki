@@ -224,7 +224,8 @@ A button is going to trigger an action.
 
 * 
 * **Example**
-    ```html
+    ```html 
+    <div class = "positive btn">Positive</div>
     ```
 
 ### 4.5 Negative
@@ -232,6 +233,7 @@ A button is going to trigger an action.
 * 
 * **Example**
     ```html
+    <div class = "Negative btn">Negative</div>
     ```
 
 ### 4.6 Fluid
