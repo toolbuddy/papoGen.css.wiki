@@ -13,13 +13,11 @@ A button is going to trigger an action.
     |---|---|---|
     | Primary | `primary` | Primary button |
     | Secondary | `secondary` | Secondary button |
-    | Basic | `basic` | Basic design of a button |
+    | Basic | `basic` | Basic design of a button with a frame|
     | Labeled | `labeled` | A Button that have a label |
     | Group | `buttons` | Buttons can exist together as a group |
     | Horizontal | `horizontal` | Horizontally grouped buttons |
     | Vertical | `vertical` | Vertically grouped buttons |
-    | Fill | `fill` | Set button's text color to white, background color = border color |
-    | Line | `line` | Set button's background color to white, border color = text color |
     | Up | `up` | A button with no bottom border radius |
     | Down | `down` | A button with no top border radius |
     | Center | `center` | A button with no border radius |
@@ -28,7 +26,6 @@ A button is going to trigger an action.
     | Small | `small` | Small button |
     | Medium | `medium` | Medium button, default size |
     | Large | `large` | Larger button |
-    | Colors | `yellow` | A button can have different colors |
 
 
 
