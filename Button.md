@@ -28,7 +28,7 @@ A button is going to trigger an action.
     | Small | `small` | Small button |
     | Medium | `medium` | Medium button, default size |
     | Large | `large` | Larger button |
-    | Colors | `yellow` | set button's color |
+    | Colors | `yellow` | A button can have different colors |
 
 
 
@@ -55,7 +55,7 @@ A button is going to trigger an action.
 
 ### 1.2 Basic
 
-* Basic, simple design of a button
+* Simple design of a button
 * **Example**
     ```html
     <div class = "basic btn"></div>
@@ -132,26 +132,31 @@ A button is going to trigger an action.
     ```
     + vertical grouped buttons
     ```html
-    <div class = "horizontal buttons">
-        <div class = "basic left btn">Left</div>
+    <div class = "vertical buttons">
+        <div class = "basic up btn">Up</div>
         <div class = "basic center btn">Center</div>
-        <div class = "basic right btn">Right</div>
+        <div class = "basic down btn">Down</div>
     </div>
     ```
     + Set grouped variations 
     ```html
-    <div class = "horizontal buttons">
-        <div class = "basic left btn">Left</div>
-        <div class = "basic center btn">Center</div>
-        <div class = "basic right btn">Right</div>
+    <div class = "red large horizontal buttons">
+        <div class = "btn">Left</div>
+        <div class = "btn">Center</div>
+        <div class = "btn">Right</div>
     </div>
     ```
 
 ### 2.2 Icon Buttons
 
-* 
+* A button can have an icon
 * **Example**
     ```html
+    <div class="horizontal buttons">
+        <div class="left btn"><i class="mail icon"></i></div>
+        <div class="center btn"><i class="heart icon"></i></div>
+        <div class="right btn"><i class="cloud icon"></i></div>
+    </div>
     ```
 
 ---
@@ -183,16 +188,32 @@ A button is going to trigger an action.
 
 ### 4.1 Colored
 
-* 
+* A button can have different colors
 * **Example**
     ```html
+    <button class="red btn">Red</button>
+    <button class="orange btn">Orange</button>
+    <button class="yellow btn">Yellow</button>
+    <button class="olive btn">Olive</button>
+    <button class="green btn">Green</button>
+    <button class="teal btn">Teal</button>
+    <button class="blue btn">Blue</button>
+    <button class="violet btn">Violet</button>
+    <button class="purple btn">Purple</button>
+    <button class="pink btn">Pink</button>
+    <button class="brown btn">Brown</button>
+    <button class="grey btn">Grey</button>
+    <button class="black btn">Black</button>
     ```
 
 ### 4.2 Size
 
-* 
+* A button can have different sizes
 * **Example**
     ```html
+    <button class="small btn">Small</button>
+    <button class="medium btn">Medium</button>
+    <button class="large btn">Large</button>
     ```
 
 ### 4.3 Toggle
