@@ -122,7 +122,7 @@ A button is going to trigger an action.
 
 * Buttons can exist together as a group
 * **Example**
-    horizontal grouped buttons
+    + horizontal grouped buttons
     ```html
     <div class = "horizontal buttons">
         <div class = "basic left btn">Left</div>
@@ -130,7 +130,7 @@ A button is going to trigger an action.
         <div class = "basic right btn">Right</div>
     </div>
     ```
-    vertical grouped buttons
+    + vertical grouped buttons
     ```html
     <div class = "horizontal buttons">
         <div class = "basic left btn">Left</div>
@@ -138,7 +138,7 @@ A button is going to trigger an action.
         <div class = "basic right btn">Right</div>
     </div>
     ```
-    Set grouped variations 
+    + Set grouped variations 
     ```html
     <div class = "horizontal buttons">
         <div class = "basic left btn">Left</div>
