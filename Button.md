@@ -11,6 +11,15 @@ A button is going to trigger an action.
 
     | Attributes | Name | Description |
     |---|---|---|
+    | Fill background | `fill` | set button's text color to white, background color = border color |
+    | Line frame | `line` | set button's background color to white, border color = text color |
+    | Group button | `buttons` | buttons grouped together |
+    | horizontal | `horizontal` | horizontally grouped buttons |
+    | vertical | `vertical` | vertically grouped buttons |
+
+
+
+
 
 ---
 ## 1. Types
