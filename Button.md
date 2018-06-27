@@ -11,13 +11,24 @@ A button is going to trigger an action.
 
     | Attributes | Name | Description |
     |---|---|---|
-    | Fill background | `fill` | set button's text color to white, background color = border color |
-    | Line frame | `line` | set button's background color to white, border color = text color |
-    | Group button | `buttons` | buttons grouped together |
-    | horizontal | `horizontal` | horizontally grouped buttons |
-    | vertical | `vertical` | vertically grouped buttons |
-
-
+    | Primary | `primary` | Primary button |
+    | Secondary | `secondary` | Secondary button |
+    | Basic | `basic` | Basic design of a button |
+    | Labeled | `labeled` | A Button that have a label |
+    | Group | `buttons` | Buttons that grouped together |
+    | Horizontal | `horizontal` | Horizontally grouped buttons |
+    | Vertical | `vertical` | Vertically grouped buttons |
+    | Fill | `fill` | Set button's text color to white, background color = border color |
+    | Line | `line` | Set button's background color to white, border color = text color |
+    | Up | `up` | A button with no bottom border radius |
+    | Down | `down` | A button with no top border radius |
+    | Center | `center` | A button with no border radius |
+    | Left | `left` | A button with no right border radius |
+    | Right | `right` | A button with no left border radius |
+    | Small | `small` | Small button |
+    | Medium | `medium` | Medium button, default size |
+    | Large | `large` | Larger button |
+    | Colors | `yellow` | set button's color |
 
 
 
