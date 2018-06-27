@@ -15,7 +15,7 @@ A button is going to trigger an action.
     | Secondary | `secondary` | Secondary button |
     | Basic | `basic` | Basic design of a button |
     | Labeled | `labeled` | A Button that have a label |
-    | Group | `buttons` | Buttons that grouped together |
+    | Group | `buttons` | Buttons can exist together as a group |
     | Horizontal | `horizontal` | Horizontally grouped buttons |
     | Vertical | `vertical` | Vertically grouped buttons |
     | Fill | `fill` | Set button's text color to white, background color = border color |
@@ -90,9 +90,15 @@ A button is going to trigger an action.
 
 ### 1.5 Label
 
-* 
+* A button with label on its left
 * **Example**
     ```html
+    <div class = "labeled btn"> 
+        <div class = "basic button">
+            <i class = "left icon mail"></i> mail
+        </div>
+        <div class = "label">receive</div>
+    </div>
     ```
 
 ### 1.6 Labeled Icon
@@ -114,9 +120,31 @@ A button is going to trigger an action.
 
 ### 2.1 Buttons
 
-* 
+* Buttons can exist together as a group
 * **Example**
+    horizontal grouped buttons
     ```html
+    <div class = "horizontal buttons">
+        <div class = "basic left btn">Left</div>
+        <div class = "basic center btn">Center</div>
+        <div class = "basic right btn">Right</div>
+    </div>
+    ```
+    vertical grouped buttons
+    ```html
+    <div class = "horizontal buttons">
+        <div class = "basic left btn">Left</div>
+        <div class = "basic center btn">Center</div>
+        <div class = "basic right btn">Right</div>
+    </div>
+    ```
+    Set grouped variations 
+    ```html
+    <div class = "horizontal buttons">
+        <div class = "basic left btn">Left</div>
+        <div class = "basic center btn">Center</div>
+        <div class = "basic right btn">Right</div>
+    </div>
     ```
 
 ### 2.2 Icon Buttons
