@@ -27,6 +27,7 @@
     * [Item](https://github.com/toolbuddy/papoGen.css/wiki/Item)
     * [Statistic](https://github.com/toolbuddy/papoGen.css/wiki/Statistic)
     * [Table](https://github.com/toolbuddy/papoGen.css/wiki/Table)
+    * [Timeline](https://github.com/toolbuddy/papoGen.css/wiki/Timeline)
 * Modules
     * [Accordion](https://github.com/toolbuddy/papoGen.css/wiki/Accordion)
     * [Breadcrumb](https://github.com/toolbuddy/papoGen.css/wiki/Breadcrumb)
@@ -38,6 +39,5 @@
     * [Progress](https://github.com/toolbuddy/papoGen.css/wiki/Progress)
     * [Rating](https://github.com/toolbuddy/papoGen.css/wiki/Rating)
     * [Tab](https://github.com/toolbuddy/papoGen.css/wiki/Tab)
-    * [Timeline](https://github.com/toolbuddy/papoGen.css/wiki/Timeline)
     * [Tooltip](https://github.com/toolbuddy/papoGen.css/wiki/Tooltip)
 * Feedback (Update soon.)
