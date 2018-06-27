@@ -38,14 +38,27 @@ A button is going to trigger an action.
 ### 1.1 Default
 
 * Default Button
+* **Example**
+    ```html
+    <div class = "btn"></div>
+    ```
 * Primary Button
+* **Example**
+    ```html
+    <div class = "primary btn"></div>
+    ```
 * Secondary Button
+* **Example**
+    ```html
+    <div class = "secondary btn"></div>
+    ```
 
 ### 1.2 Basic
 
-* 
+* Basic, simple design of a button
 * **Example**
     ```html
+    <div class = "basic btn"></div>
     ```
 
 ### 1.3 Inverted
@@ -57,9 +70,22 @@ A button is going to trigger an action.
 
 ### 1.4 Icon
 
-* 
+* button with only icon
 * **Example**
     ```html
+    <div class = "basic btn">
+        <i class = "icon cloud"></i>
+    </div>
+    ```
+* button with text and icon
+* **Example**
+    ```html
+    <div class = "basic btn">
+        <i class = "left icon cloud"></i> cloud
+    </div>
+    <div class = "basic btn">
+        cloud <i class = "right icon cloud"></i>
+    </div>
     ```
 
 ### 1.5 Label
