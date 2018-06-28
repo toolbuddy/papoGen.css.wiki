@@ -108,7 +108,7 @@ A *label* is used to represent the category of content
 * **Example**
     ```html
     <div class="large basic green labels">
-  	<div class="label"> Fun </div>
+        <div class="label"> Fun </div>
   	<div class="label"> Happy </div>
   	<div class="label"> Smart </div>
   	<div class="label"> Witty </div>
