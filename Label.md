@@ -11,5 +11,6 @@ A *label* is used to represent the category of content
 
     | Attributes | Name | Description |
     |---|---|---|
+    | Basic | ||
 
 ---
